@@ -1,0 +1,6 @@
+github.com/BurntSushi/toml v1.3.2 h1:o7IhLm0Msx3BaB+n3Ag7L8EVlByGnpq14C4YWiu/gL8=
+github.com/BurntSushi/toml v1.3.2/go.mod h1:CxXYINrC8qIiEnFrOxCa7Jy5BFHlXnUU2pbicEuybxQ=
+github.com/anhgelus/license-generator v0.0.0-20240508131445-e401c93b9f47 h1:N/QhCsLi3Z1Upfkz9QYlPLKxFk1oPKmvObzZpOiqAzE=
+github.com/anhgelus/license-generator v0.0.0-20240508131445-e401c93b9f47/go.mod h1:/t9eDpufADdH4KtjR1/mNS9Wxr9O3Pw67ofuBmEj0oA=
+github.com/basgys/go-gpl v0.0.0-20230209111130-4e0087feed95 h1:K9X3r6eO+Fa1sbcoyWEz5s6R6z3GlpIe9KC5qfcTUX4=
+github.com/basgys/go-gpl v0.0.0-20230209111130-4e0087feed95/go.mod h1:XY/3nkvH5NfeP5X7QNqbwhdXwwD6TCA+NgUHI+UrUPY=
